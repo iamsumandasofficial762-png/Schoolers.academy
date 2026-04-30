@@ -11,18 +11,18 @@
 							<div class="row">
 								<div class="col-md-6 col-sm-12 col-xs-6">
 									<ul>
-										<li><a href="#">Themeforest</a></li>
-										<li><a href="#">Graphicriver</a></li>
-										<li><a href="#">Commodity</a></li>
-										<li><a href="#">Mutual Funds</a></li>
-										<li><a href="#">Advisors</a></li>
+										<li><a href="{{ route('main.soon') }}">Themeforest</a></li>
+										<li><a href="{{ route('main.soon') }}">Graphicriver</a></li>
+										<li><a href="{{ route('main.soon') }}">Commodity</a></li>
+										<li><a href="{{ route('main.soon') }}">Mutual Funds</a></li>
+										<li><a href="{{ route('main.soon') }}">Advisors</a></li>
 									</ul>
 								</div>
 								<div class="col-md-6 col-sm-12 col-xs-6">
 									<ul>
 										<li><a href="about-us.html">About us</a></li>
-										<li><a href="#">Service</a></li>
-										<li><a href="#">Case Studies</a></li>
+										<li><a href="{{ route('main.soon') }}">Service</a></li>
+										<li><a href="{{ route('main.soon') }}">Case Studies</a></li>
 										<li><a href="events.html">Event</a></li>
 										<li><a href="contact.html">Contact us</a></li>
 										<li><a href="faq.html">Faq</a></li>
@@ -58,7 +58,7 @@
 
 				<div class="bottom-footer">
 					<div class="container">
-						<p>Copyright &copy; 2018 <a href="#" class="tran3s">Remakri</a> Template by <a href="#" class="tran3s" target="_blank">Template_mr</a></p>
+						<p>Copyright &copy; 2018 <a href="{{ route('main.soon') }}" class="tran3s">Remakri</a> Template by <a href="{{ route('main.soon') }}" class="tran3s" target="_blank">Template_mr</a></p>
 					</div> <!-- /.container -->
 				</div> <!-- /.bottom-footer -->
 			</footer>

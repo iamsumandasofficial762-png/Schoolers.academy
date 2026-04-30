@@ -544,7 +544,7 @@
 					<div class="main-bg-wrapper">
 						<div class="opacity clearfix">
 							<h4 class="float-left">To Boost Science Learning, Start Early 4 Ways to Explore Science <br> with Your Child</h4>
-							<a href="#" class="float-right theme-line-button theme-button home-cta-button">Start Now !</a>
+							<a href="{{ route('main.soon') }}" class="float-right theme-line-button theme-button home-cta-button">Start Now !</a>
 						</div> <!-- /.opacity -->
 					</div> <!-- /.main-bg-wrapper -->
 				</div> <!-- /.container -->
@@ -945,8 +945,8 @@
 						</p>
 
 						<div class="hero-buttons">
-							<a href="#" class="btn primary">Start Exploring →</a>
-							<a href="#" class="btn secondary">Contact Us</a>
+							<a href="{{ route('main.soon') }}" class="btn primary">Start Exploring →</a>
+							<a href="{{ route('main.soon') }}" class="btn secondary">Contact Us</a>
 						</div>
 
 						<p class="micro">

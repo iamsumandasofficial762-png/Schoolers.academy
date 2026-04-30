@@ -45,7 +45,7 @@
 						<div class="col-sm-5 col-xs-12 left-list">
 							<!-- Logo -->
 							<div class="logo float-left">
-								<a href="index-2.html">
+								<a href="{{ route('main.index') }}">
 									<img src="{{ asset('assets/images/logo/logo.png') }}" alt="Logo" style="height: 60px;">
 									
 								</a>
@@ -55,22 +55,22 @@
 
 						<div class="col-sm-7 col-xs-12 right-list text-right">
 							<ul>
-								<li><a href="#">For Learners </a></li>
+								<li><a href="{{ route('main.soon') }}">For Learners </a></li>
 								<li style="color: #fff;">|</li>
-								<li><a href="#">For Parents</a></li>
+								<li><a href="{{ route('main.soon') }}">For Parents</a></li>
 								<li style="color: #fff;">|</li>
-								<li><a href="#">For Institutions</a></li>
+								<li><a href="{{ route('main.soon') }}">For Institutions</a></li>
 								<li style="color: #fff;">|</li>
-								<li><a href="#">Sign In</a></li>
+								<li><a href="{{ route('main.soon') }}">Sign In</a></li>
 								<li style="color: #fff;">|</li>
-								<li><a href="#">Contact</a></li>
+								<li><a href="{{ route('main.soon') }}">Contact</a></li>
 								<!-- <li>
 									<ul class="social-icon">
-										<li><a href="#" class="tran3s"><i class="fab fa-facebook-f"></i></a></li>
-										<li><a href="#" class="tran3s"><i class="fab fa-twitter"></i></a></li>
-										<li><a href="#" class="tran3s"><i class="fab fa-skype"></i></a></li>
-										<li><a href="#" class="tran3s"><i class="fab fa-pinterest"></i></a></li>
-										<li><a href="#" class="tran3s"><i class="fab fa-google-plus"></i></a></li>
+										<li><a href="{{ route('main.soon') }}" class="tran3s"><i class="fab fa-facebook-f"></i></a></li>
+										<li><a href="{{ route('main.soon') }}" class="tran3s"><i class="fab fa-twitter"></i></a></li>
+										<li><a href="{{ route('main.soon') }}" class="tran3s"><i class="fab fa-skype"></i></a></li>
+										<li><a href="{{ route('main.soon') }}" class="tran3s"><i class="fab fa-pinterest"></i></a></li>
+										<li><a href="{{ route('main.soon') }}" class="tran3s"><i class="fab fa-google-plus"></i></a></li>
 									</ul>
 								</li> -->
 							</ul>
@@ -98,12 +98,12 @@
 
 							<div class="collapse navbar-collapse" id="navbar-collapse-1">
 								<ul class="nav">
-									<li class="dropdown-holder active">
+									<li class="dropdown-holder {{ request()->routeIs('main.index') ? 'active' : '' }}">
 										<a href="{{ route('main.index') }}">Home</a>
 									</li>
 
-									<li class="dropdown-holder">
-										<a href="">Discover</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.discover') ? 'active' : '' }}">
+										<a href="{{ route('main.discover') }}">Discover</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">Schools</a></li>
 											<li><a href="{{ route('main.soon') }}">Universities</a></li>
@@ -114,8 +114,8 @@
 										</ul>
 									</li>
 
-									<li class="dropdown-holder">
-										<a href="">News</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.news') ? 'active' : '' }}">
+										<a href="{{ route('main.news') }}">News</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">K12 News</a></li>
 											<li><a href="{{ route('main.soon') }}">University News</a></li>
@@ -130,8 +130,8 @@
 										</ul>
 									</li>
 
-									<li class="dropdown-holder">
-										<a href="">Views</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.views') ? 'active' : '' }}">
+										<a href="{{ route('main.views') }}">Views</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">Expert Opinions</a></li>
 											<li><a href="{{ route('main.soon') }}">Columns</a></li>
@@ -140,8 +140,8 @@
 										</ul>
 									</li>
 
-									<li class="dropdown-holder">
-										<a href="">Interviews</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.interviews') ? 'active' : '' }}">
+										<a href="{{ route('main.interviews') }}">Interviews</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">Leaders</a></li>
 											<li><a href="{{ route('main.soon') }}">Founders</a></li>
@@ -150,8 +150,8 @@
 										</ul>
 									</li>
 
-									<li class="dropdown-holder">
-										<a href="">Reviews</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.reviews') ? 'active' : '' }}">
+										<a href="{{ route('main.reviews') }}">Reviews</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">School Reviews</a></li>
 											<li><a href="{{ route('main.soon') }}">University Reviews</a></li>
@@ -160,8 +160,8 @@
 										</ul>
 									</li>
 
-									<li class="dropdown-holder">
-										<a href="">Perviews</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.perviews') ? 'active' : '' }}">
+										<a href="{{ route('main.perviews') }}">Perviews</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">Policy Explainers</a></li>
 											<li><a href="{{ route('main.soon') }}">Reform Scans</a></li>
@@ -169,8 +169,8 @@
 										</ul>
 									</li>
 
-									<li class="dropdown-holder">
-										<a href="">Tests</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.tests') ? 'active' : '' }}">
+										<a href="{{ route('main.tests') }}">Tests</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">Beginners’ Test</a></li>
 											<li><a href="{{ route('main.soon') }}">SoSTET</a></li>
@@ -181,8 +181,8 @@
 											<li><a href="{{ route('main.soon') }}">BMET</a></li>
 										</ul>
 									</li>
-									<li class="dropdown-holder">
-										<a href="">Events</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.events') ? 'active' : '' }}">
+										<a href="{{ route('main.events') }}">Events</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">ALEM</a></li>
 											<li><a href="{{ route('main.soon') }}">Awards</a></li>
@@ -193,8 +193,8 @@
 											<li><a href="{{ route('main.soon') }}">AsenTalks</a></li>
 										</ul>
 									</li>
-									<li class="dropdown-holder">
-										<a href="">Councils</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.councils') ? 'active' : '' }}">
+										<a href="{{ route('main.councils') }}">Councils</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">GESEC Worldwide</a></li>
 											<li><a href="{{ route('main.soon') }}">ITEC Worldwide</a></li>
@@ -204,8 +204,8 @@
 											<li><a href="{{ route('main.soon') }}">BMEC Worldwide</a></li>
 										</ul>
 									</li>
-									<li class="dropdown-holder">
-										<a href="">Services</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.services') ? 'active' : '' }}">
+										<a href="{{ route('main.services') }}">Services</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">BYDB</a></li>
 											<li><a href="{{ route('main.soon') }}">Premium Listings</a></li>
@@ -214,8 +214,8 @@
 											<li><a href="{{ route('main.soon') }}">Publications</a></li>
 										</ul>
 									</li>
-									<li class="dropdown-holder">
-										<a href="">About</a>
+									<li class="dropdown-holder {{ request()->routeIs('main.about') ? 'active' : '' }}">
+										<a href="{{ route('main.about') }}">About</a>
 										<ul class="sub-menu">
 											<li><a href="{{ route('main.soon') }}">Mission</a></li>
 											<li><a href="{{ route('main.soon') }}">Methodology</a></li>
@@ -236,7 +236,7 @@
 
 									<!-- <li><a href="contact.html">Contact</a></li>
 									<li class="join-us">
-										<a href="#" class="theme-solid-button">Join Now</a>
+										<a href="{{ route('main.soon') }}" class="theme-solid-button">Join Now</a>
 									</li> -->
 								</ul>
 							</div>

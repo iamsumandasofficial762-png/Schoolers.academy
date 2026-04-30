@@ -1,7 +1,8 @@
 <x-header>
 
 </x-header>
-
+<x-path-bar title="coming soon" route="main.soon">
+	</x-path-bar>
 <section class="coming-soon-page">
     <div class="coming-soon-overlay">
         <div class="container">
